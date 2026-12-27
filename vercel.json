@@ -1,0 +1,69 @@
+{
+  "redirects": [
+    {
+      "source": "/wp-admin/:path*",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/wp-content/:path*",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/faq",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/feed",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/russian-escorts-categories",
+      "destination": "/blog",
+      "permanent": true
+    },
+    {
+      "source": "/russian-escorts-availability",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/patterns-of-software-non-compliance-and-legal-ramifications",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/vavada-kazino-zerkalo-dlia-stabil-nogo-dostupa-k-igram",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/near-the-park-hotel",
+      "destination": "/the-park-hotel-nearby-escorts",
+      "permanent": true
+    },
+    {
+      "source": "/near-leela-place",
+      "destination": "/the-leela-palace-nearby-escorts",
+      "permanent": true
+    },
+    {
+      "source": "/chennai/:location",
+      "destination": "/:location",
+      "permanent": true
+    },
+    {
+      "source": "/russian-escorts-in-goa",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/russian-escorts-in-north-goa",
+      "destination": "/",
+      "permanent": true
+    }
+  ]
+}

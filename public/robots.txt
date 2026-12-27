@@ -1,0 +1,17 @@
+User-agent: *
+Allow: /
+
+
+User-agent: Googlebot
+Allow: /
+
+User-agent: Googlebot-Image
+Allow: /
+
+User-agent: AhrefsBot
+Allow: /
+
+User-agent: SemrushBot
+Allow: /
+
+Sitemap: https://foreignescort.com/sitemap.xml

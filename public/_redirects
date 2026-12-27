@@ -1,0 +1,7 @@
+# Cloudflare Pages / static edge — 301 to homepage (GSC 404 cleanup)
+/wp-admin/*  /  301
+/wp-content/*  /  301
+/russian-escorts-in-goa  /  301
+/russian-escorts-in-north-goa  /  301
+/russian-escorts-in-goa/  /  301
+/russian-escorts-in-north-goa/  /  301
